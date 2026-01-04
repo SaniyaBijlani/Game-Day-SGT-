@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(162, 209, 220);
+}
+#convertBtn{
+    font-size: larger;
+    height:28px;
+    width:120px;
+    background-color: #54453f;
+    color: white;
+}
+#input{
+    height:20px;
+    width:200px;
+}
